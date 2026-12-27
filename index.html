@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero Studio Scheduler</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+<h1>Zero Studio Scheduler</h1>
+<p><strong>A private, internal upload scheduler used by one channel owner for his own YouTube channels.</strong></p>
+<h2>What it does</h2>
+<ul>
+<li>Runs on the owner's own Windows PC (a local Python script started by Windows Task Scheduler twice a day).</li>
+<li>Reads a local publishing calendar of finished, owner-approved long-form videos.</li>
+<li>Uploads each video to the owner's own channel as <em>private</em> with a scheduled publish time (<code>publishAt</code>) using the YouTube Data API v3, then sets the custom thumbnail.</li>
+<li>Reads back the video status to confirm the schedule, and writes a local report.</li>
+</ul>
+<h2>What it does not do</h2>
+<ul>
+<li>It has no other users: only the owner authorizes his own channels via Google OAuth.</li>
+<li>It does not collect, sell, share or display YouTube data or any personal data of other people.</li>
+<li>It does not post comments, like videos, change other channels or automate engagement.</li>
+</ul>
+<h2>Scopes used</h2>
+<p><code>youtube.upload</code> (upload videos), <code>youtube.readonly</code> (check the owner's own uploads to avoid duplicates), <code>youtube.force-ssl</code> (set thumbnail and schedule on the owner's own videos).</p>
+<p>This tool uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<footer>Zero Studio Scheduler — internal tool, not affiliated with or endorsed by YouTube or Google.</footer>
+</body></html>
